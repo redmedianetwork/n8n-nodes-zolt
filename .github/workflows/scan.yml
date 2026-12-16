@@ -1,0 +1,26 @@
+name: n8n package scan
+
+# Runs n8n's own check on the published package (provenance, source match,
+# lint rules). Run it by hand after each release, before asking n8n to verify.
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Version to scan (blank = latest)'
+        required: false
+        default: ''
+
+permissions:
+  contents: read
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Scan
+        run: npx -y @n8n/scan-community-package "n8n-nodes-zolt${VERSION:+@$VERSION}"
+        env:
+          VERSION: ${{ inputs.version }}
