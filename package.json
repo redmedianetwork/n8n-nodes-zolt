@@ -1,0 +1,59 @@
+{
+  "name": "n8n-nodes-zolt",
+  "version": "0.2.0",
+  "description": "n8n nodes for Zolt: check a post's claims against the business's own material, save drafts, send them to a person to approve, and start a workflow when a person approves. No node can approve.",
+  "license": "MIT",
+  "homepage": "https://getzolt.ai/developers/api",
+  "keywords": [
+    "n8n-community-node-package",
+    "zolt",
+    "social media",
+    "approval",
+    "content check"
+  ],
+  "author": {
+    "name": "Zolt AI",
+    "email": "support@getzolt.ai",
+    "url": "https://getzolt.ai"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/redmedianetwork/n8n-nodes-zolt.git"
+  },
+  "bugs": {
+    "url": "https://github.com/redmedianetwork/n8n-nodes-zolt/issues"
+  },
+  "scripts": {
+    "build": "n8n-node build",
+    "build:watch": "tsc --watch",
+    "dev": "n8n-node dev",
+    "lint": "n8n-node lint",
+    "lint:fix": "n8n-node lint --fix",
+    "release": "n8n-node release",
+    "prepublishOnly": "n8n-node prerelease"
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "strict": true,
+    "credentials": [
+      "dist/credentials/ZoltApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/Zolt/Zolt.node.js",
+      "dist/nodes/ZoltTrigger/ZoltTrigger.node.js"
+    ]
+  },
+  "devDependencies": {
+    "@n8n/node-cli": "^1.6.4",
+    "eslint": "9.39.4",
+    "prettier": "3.8.3",
+    "release-it": "21.2.0",
+    "typescript": "5.9.3"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  }
+}

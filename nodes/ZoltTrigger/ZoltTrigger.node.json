@@ -1,0 +1,10 @@
+{
+	"node": "n8n-nodes-zolt.zoltTrigger",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Marketing & Content", "Productivity"],
+	"resources": {
+		"credentialDocumentation": [{ "url": "https://getzolt.ai/developers/api" }],
+		"primaryDocumentation": [{ "url": "https://getzolt.ai/developers/api" }]
+	}
+}
