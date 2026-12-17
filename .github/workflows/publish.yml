@@ -80,6 +80,9 @@ jobs:
         with:
           node-version: 'lts/*'
           cache: 'npm'
+          # Needed for npm's trusted publishing (OIDC): without it npm never
+          # asks GitHub for a token and stops with ENEEDAUTH (0.2.1, 2026-12-17).
+          registry-url: 'https://registry.npmjs.org'
 
       - name: Install dependencies
         run: 'npm ci'
