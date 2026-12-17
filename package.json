@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-zolt",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "n8n nodes for Zolt: check a post's claims against the business's own material, save drafts, send them to a person to approve, and start a workflow when a person approves. No node can approve.",
   "license": "MIT",
   "homepage": "https://getzolt.ai/developers/api",
